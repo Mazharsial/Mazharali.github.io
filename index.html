@@ -1,425 +1,546 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mazhar Sial | AI/ML Engineer</title>
-    
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mazhar Ali — AI / Machine Learning Engineer</title>
+  <meta name="description" content="Mazhar Ali — AI & Machine Learning Engineer and Automation Developer. Building production AI systems: LLM & voice agents, computer vision, and e-commerce automation. Shipped Cartio and Supplement SafetyOps.">
+  <meta name="author" content="Mazhar Ali">
+  <link rel="canonical" href="https://mazharsial.github.io/">
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="script.js">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mazhar Ali — AI / Machine Learning Engineer">
+  <meta property="og:description" content="Production AI systems: LLM & voice agents, computer vision, and automation. Creator of Cartio and Supplement SafetyOps.">
+  <meta property="og:url" content="https://mazharsial.github.io/">
+  <meta property="og:image" content="https://mazharsial.github.io/images/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232dd4ff'/%3E%3Cstop offset='1' stop-color='%238b7bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%230c0f16'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='52' font-weight='700' text-anchor='middle' fill='url(%23g)'%3EM%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts + icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"Person","name":"Mazhar Ali",
+    "jobTitle":"AI / Machine Learning Engineer",
+    "url":"https://mazharsial.github.io/",
+    "email":"mailto:mazisial9296@gmail.com",
+    "sameAs":["https://github.com/Mazharsial","https://www.linkedin.com/in/mazhar-sial-216a3b347"],
+    "address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"Pakistan"}
+  }
+  </script>
 </head>
 <body>
+<a href="#projects" class="skip">Skip to projects</a>
 
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">Mazhar Sial</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" style="background: white;">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="1-Mazhar_Ali_Resume.pdf" target="_blank">Resume</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-        <div class="hero-bg-glow"></div>
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 order-lg-1 order-2">
-                    <h5 class="text-uppercase text-muted letter-spacing-2">Hello, I'm</h5>
-                    <h1 class="hero-title">Mazhar Sial</h1>
-                    <h3 class="hero-subtitle">AI & Machine Learning Engineer</h3>
-                    <p class="lead mb-4 ">
-                        Transforming data into intelligent solutions. Specialized in Deep Learning, Computer Vision, and Predictive Modeling.
-                    </p>
-                    <div class="d-flex gap-3 flex-wrap justify-content-md-start justify-content-center">
-                        <a href="#contact" class="btn btn-glow">Hire Me</a>
-                        <a href="#projects" class="btn btn-outline-glow">View Work</a>
-                        <a href="1-Mazhar_Ali_Resume.pdf" target="_blank" class="btn btn-outline-glow"><i class="fas fa-download me-2"></i>Download Resume</a>
-                    </div>
-                    <div class="social-icons mt-4">
-                        <a href="https://github.com/Mazharsial" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/mazhar-sial-216a3b347" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="mailto:mazisial9296@gmail.com"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-                <div class="col-lg-6 order-lg-2 order-1 mb-5 mb-lg-0 text-center">
-                    <div class="profile-img-container">
-                        <img src="images/3_1767269557971.jpg" alt="Mazhar Sial" class="profile-img">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-12">
-                    <h2 class="section-title">About Me</h2>
-                    <p class="text-muted">
-                        I am a passionate AI/ML Engineer with a strong track record of building intelligent systems. 
-                        My journey involves solving complex problems using data-driven approaches. I have hands-on experience 
-                        in developing and deploying machine learning models, working with neural networks, and automating 
-                        processes to drive business efficiency.
-                    </p>
-                    <div class="row mt-4">
-                        <div class="col-md-4 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-brain fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-0">Problem Solver</h5>
-                                    <small class="text-muted">Algorithmic Thinking</small>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-code fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-0">Developer</h5>
-                                    <small class="text-muted">Clean & Efficient Code</small>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4 mb-3">
-                            <div class="d-flex align-items-center">
-                                <i class="fas fa-rocket fa-2x text-primary me-3"></i>
-                                <div>
-                                    <h5 class="mb-0">Innovator</h5>
-                                    <small class="text-muted">Latest Technologies</small>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" style="background-color: #0d0d14;">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="skill-item">
-                        <div class="d-flex justify-content-between">
-                            <span>Python (Pandas, NumPy)</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="progress"><div class="progress-bar" style="width: 95%"></div></div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="d-flex justify-content-between">
-                            <span>Machine Learning (Scikit-Learn)</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress"><div class="progress-bar" style="width: 90%"></div></div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="d-flex justify-content-between">
-                            <span>Deep Learning (TensorFlow, PyTorch)</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress"><div class="progress-bar" style="width: 85%"></div></div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="skill-item">
-                        <div class="d-flex justify-content-between">
-                            <span>Computer Vision (OpenCV, YOLO)</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress"><div class="progress-bar" style="width: 80%"></div></div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="d-flex justify-content-between">
-                            <span>Data Visualization</span>
-                            <span>88%</span>
-                        </div>
-                        <div class="progress"><div class="progress-bar" style="width: 88%"></div></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-<section id="projects">
-    <div class="container">
-        <h2 class="section-title">My Projects</h2>
-        <p class="text-muted mb-5">Here are some of the key projects I've worked on.</p>
-
-        <div class="row g-4">
-
-            <!-- Project 1 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card-custom">
-                    <div class="card-img-wrapper">
-                        <img src="images/Blood_group_typeScreenshot_2026-01-01-22-39-34-26_254de13a4bc8758c9908fff1f73e3725.jpg"
-                             alt="Blood group type" class="card-img">
-                    </div>
-                    <div class="card-body">
-                        <h5 class="card-title">Blood Group Type Detection</h5>
-                        <div class="mb-3">
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">YOLOv8, OpenCV</span>
-                        </div>
-                        <p class="text-muted small">
-                            Implemented image-processing techniques and ML classifiers for blood-type recognition.
-                        </p>
-
-                        <div class="d-flex gap-2">
-                            <a href="https://github.com/Mazharsial/Blood-Group-Type-Detection-using-YOLOV8m"
-                               target="_blank" class="btn btn-outline-dark btn-sm">
-                                View Code
-                            </a>
-                            <a href="https://www.linkedin.com/posts/mazhar-sial-216a3b347_digitalimageprocessing-dip-aiinhealthcare-activity-7405689602755260416-yG04?utm_source=share&utm_medium=member_android&rcm=ACoAAFbUJnIBMrQ6Epd1U-9YUnWnyQHq3G--FOs"
-                               target="_blank" class="btn btn-primary btn-sm">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card-custom">
-                    <div class="card-img-wrapper">
-                        <img src="images/Image_forgery_detection_Screenshot 2026-01-01 225813.png"
-                             alt="Forgery detection" class="card-img">
-                    </div>
-                    <div class="card-body">
-                        <h5 class="card-title">Forgery Detection System</h5>
-                        <div class="mb-3">
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">CNN, TensorFlow</span>
-                        </div>
-                        <p class="text-muted small">
-                            Trained a CNN-based model to detect forged vs genuine images.
-                        </p>
-
-                        <div class="d-flex gap-2">
-                            <a href="https://github.com/YOUR_REPO_LINK"
-                               target="_blank" class="btn btn-outline-dark btn-sm">
-                                View Code
-                            </a>
-                            <a href="https://www.linkedin.com/posts/YOUR_VIDEO_LINK"
-                               target="_blank" class="btn btn-primary btn-sm">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card-custom">
-                    <div class="card-img-wrapper">
-                        <img src="images/Hnd_written_digit_Screenshot_2026-01-01-22-39-47-95_254de13a4bc8758c9908fff1f73e3725.jpg"
-                             alt="Handwritten Digit" class="card-img">
-                    </div>
-                    <div class="card-body">
-                        <h5 class="card-title">Handwritten Digit Recognition (MNIST)</h5>
-                        <div class="mb-3">
-                            <span class="tech-badge">Deep Learning</span>
-                        </div>
-                        <p class="text-muted small">
-                            CNN-based handwritten digit recognition with real-time prediction.
-                        </p>
-
-                        <div class="d-flex gap-2">
-                            <a href="https://github.com/Mazharsial/Handwritten-Digit-Recognition-using-CNN-Streamlit"
-                               target="_blank" class="btn btn-outline-dark btn-sm">
-                                View Code
-                            </a>
-                            <a href="https://www.linkedin.com/posts/mazhar-sial-216a3b347_day8-deeplearning-machinelearning-activity-7391514586769772558-MpJa?utm_source=share&utm_medium=member_android&rcm=ACoAAFbUJnIBMrQ6Epd1U-9YUnWnyQHq3G--FOs"
-                               target="_blank" class="btn btn-primary btn-sm">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card-custom">
-                    <div class="card-img-wrapper">
-                        <img src="images/Brain_tumer_Screenshot 2026-01-01 230315.png"
-                             alt="Brain tumor detection" class="card-img">
-                    </div>
-                    <div class="card-body">
-                        <h5 class="card-title">Brain Tumor Detection</h5>
-                        <div class="mb-3">
-                            <span class="tech-badge">CNN</span>
-                            <span class="tech-badge">Medical Imaging</span>
-                        </div>
-                        <p class="text-muted small">
-                            CNN-based MRI brain tumor classification using EfficientNet.
-                        </p>
-
-                        <div class="d-flex gap-2">
-                            <a href="https://github.com/YOUR_REPO_LINK"
-                               target="_blank" class="btn btn-outline-dark btn-sm">
-                                View Code
-                            </a>
-                            <a href="https://www.linkedin.com/posts/YOUR_VIDEO_LINK"
-                               target="_blank" class="btn btn-primary btn-sm">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card-custom">
-                    <div class="card-img-wrapper">
-                        <img src="images/vehicle_number_plate_Screenshot 2026-01-01 230602.png"
-                             alt="Vehicle plate detection" class="card-img">
-                    </div>
-                    <div class="card-body">
-                        <h5 class="card-title">Vehicle Number Plate Detection</h5>
-                        <div class="mb-3">
-                            <span class="tech-badge">YOLOv8</span>
-                            <span class="tech-badge">OCR</span>
-                        </div>
-                        <p class="text-muted small">
-                            YOLO-based detection with Tesseract OCR for text extraction.
-                        </p>
-
-                        <div class="d-flex gap-2">
-                            <a href="https://github.com/YOUR_REPO_LINK"
-                               target="_blank" class="btn btn-outline-dark btn-sm">
-                                View Code
-                            </a>
-                            <a href="https://www.linkedin.com/posts/YOUR_VIDEO_LINK"
-                               target="_blank" class="btn btn-primary btn-sm">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6 -->
-            <div class="col-md-6 col-lg-4">
-                <div class="card-custom">
-                    <div class="card-img-wrapper">
-                        <img src="images/Movie_recommendation_systemScreenshot_2026-01-01-22-41-14-79_254de13a4bc8758c9908fff1f73e3725.jpg"
-                             alt="Movie recommendation" class="card-img">
-                    </div>
-                    <div class="card-body">
-                        <h5 class="card-title">Movie Recommendation System</h5>
-                        <div class="mb-3">
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">ML</span>
-                        </div>
-                        <p class="text-muted small">
-                            Content-based recommendation using cosine similarity.
-                        </p>
-
-                        <div class="d-flex gap-2">
-                            <a href="https://github.com/Mazharsial/Movie-recommeder-system"
-                               target="_blank" class="btn btn-outline-dark btn-sm">
-                                View Code
-                            </a>
-                            <a href="https://www.linkedin.com/posts/mazhar-sial-216a3b347_machinelearning-datascience-python-activity-7390429476595175424-QayN?utm_source=share&utm_medium=member_android&rcm=ACoAAFbUJnIBMrQ6Epd1U-9YUnWnyQHq3G--FOs"
-                               target="_blank" class="btn btn-primary btn-sm">
-                                Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
+<!-- ===================== NAV ===================== -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand"><span class="dot"></span>Mazhar Ali</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <div class="nav-social">
+        <a href="https://github.com/Mazharsial" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/mazhar-sial-216a3b347" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+      <a href="1-Mazhar_Ali_Resume.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-download"></i> Resume</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
     </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header id="home" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow hero-eyebrow">AI / Machine Learning Engineer</div>
+      <h1>Engineering intelligent systems.<span class="line2 grad-text">Automating what matters.</span></h1>
+      <p class="hero-lead">
+        I'm Mazhar Ali, an AI/ML engineer at eTechFlow who builds and ships end-to-end AI products —
+        LLM-powered voice &amp; chat agents, computer-vision models, and e-commerce automation — from
+        first prototype to production deployment.
+      </p>
+      <div class="hero-meta">
+        <span><i class="fas fa-location-dot"></i> Lahore, Pakistan</span>
+        <span><i class="fas fa-briefcase"></i> Junior AI Engineer @ eTechFlow</span>
+        <span><i class="fas fa-graduation-cap"></i> BS Computer Science</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-layer-group"></i> Explore My Work</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Let's Connect</a>
+        <div class="hero-socials">
+          <a href="https://github.com/Mazharsial" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/mazhar-sial-216a3b347" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="halo"></div>
+      <div class="portrait"><img src="images/profile.jpg" alt="Portrait of Mazhar Ali" width="310" height="380"></div>
+      <div class="float-card fc-1">
+        <div class="ic"><i class="fas fa-robot"></i></div>
+        <div><b>LLM &amp; Voice AI</b><small>VAPI · OpenAI · Gemini · Claude</small></div>
+      </div>
+      <div class="float-card fc-2">
+        <div class="ic"><i class="fas fa-eye"></i></div>
+        <div><b>Computer Vision</b><small>YOLOv8 · OpenCV · OCR</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="stats">
+      <div class="stat reveal"><div class="n grad-text">2+ yrs</div><div class="l">Hands-on AI/ML experience</div></div>
+      <div class="stat reveal d1"><div class="n grad-text">2</div><div class="l">Production SaaS apps shipped</div></div>
+      <div class="stat reveal d2"><div class="n grad-text">15+</div><div class="l">AI / ML / automation projects</div></div>
+      <div class="stat reveal d3"><div class="n grad-text">20+</div><div class="l">Commercial Magento modules</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">About</div>
+      <h2 class="section-title">Turning models and workflows into products people use.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="about-p">
+          I'm an <strong>AI / Machine Learning Engineer and AI Developer</strong> currently working as a
+          Junior AI Engineer at <strong>eTechFlow</strong>, with 2+ years of hands-on experience building and
+          deploying end-to-end ML systems, LLM-powered conversational AI, computer-vision models, and
+          production backends in Python.
+        </p>
+        <p class="about-p">
+          I built and shipped <strong>Cartio</strong>, an AI-powered Shopify cart-recovery SaaS with autonomous
+          voice-AI phone agents and two-way WhatsApp &amp; SMS conversational recovery, and
+          <strong>Supplement SafetyOps</strong>, a regulated FDA-compliance Shopify app that tracks
+          adverse-event reporting deadlines with an auditable, tamper-evident trail.
+        </p>
+        <p class="about-p">
+          My work spans <strong>NLP and generative AI</strong> (OpenAI, Google Gemini, Anthropic Claude, VAPI voice AI),
+          <strong>computer vision</strong> (YOLOv8, CNNs, OCR), REST API design, workflow automation with n8n, and
+          Docker-based deployment on Linux. I care about clean, well-documented, production-ready code.
+        </p>
+      </div>
+      <div class="about-side">
+        <div class="mini-card reveal d1">
+          <h4><i class="fas fa-briefcase" style="color:var(--accent)"></i>&nbsp; Currently</h4>
+          <p>Junior AI Engineer at eTechFlow — building AI recovery &amp; compliance products on Shopify.</p>
+        </div>
+        <div class="mini-card reveal d2">
+          <h4><i class="fas fa-graduation-cap" style="color:var(--accent)"></i>&nbsp; Education</h4>
+          <p>BS Computer Science, Superior University, Lahore (2023–2027), CGPA 3.43.</p>
+        </div>
+        <div class="reveal d3 pill-row">
+          <span class="chip"><i class="fas fa-code"></i> Python</span>
+          <span class="chip"><i class="fas fa-brain"></i> Deep Learning</span>
+          <span class="chip"><i class="fas fa-gears"></i> Automation</span>
+          <span class="chip"><i class="fas fa-store"></i> Shopify</span>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- ===================== EXPERTISE ===================== -->
+<section id="expertise" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Technical Expertise</div>
+      <h2 class="section-title">A full AI engineering toolkit.</h2>
+      <p class="section-sub">Grouped by capability — technologies I use in real projects, not a wishlist.</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-card reveal"><div class="ic"><i class="fas fa-brain"></i></div>
+        <h3>AI &amp; Machine Learning</h3>
+        <div class="tags"><span class="tag">Scikit-learn</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">PyTorch</span><span class="tag">CNN / ANN</span><span class="tag">EfficientNet</span><span class="tag">Feature Engineering</span><span class="tag">SMOTE</span></div>
+      </div>
+      <div class="exp-card reveal d1"><div class="ic"><i class="fas fa-eye"></i></div>
+        <h3>Computer Vision &amp; OCR</h3>
+        <div class="tags"><span class="tag">OpenCV</span><span class="tag">YOLOv8 / YOLOv8m</span><span class="tag">Object Detection</span><span class="tag">Image Processing</span><span class="tag">Tesseract OCR</span></div>
+      </div>
+      <div class="exp-card reveal d2"><div class="ic"><i class="fas fa-comments"></i></div>
+        <h3>NLP &amp; Generative AI</h3>
+        <div class="tags"><span class="tag">LLM APIs</span><span class="tag">OpenAI</span><span class="tag">Google Gemini</span><span class="tag">Anthropic Claude</span><span class="tag">VAPI Voice AI</span><span class="tag">RAG</span><span class="tag">Prompt Engineering</span><span class="tag">Text Classification</span></div>
+      </div>
+      <div class="exp-card reveal"><div class="ic"><i class="fas fa-diagram-project"></i></div>
+        <h3>AI Agents &amp; Automation</h3>
+        <div class="tags"><span class="tag">n8n</span><span class="tag">AI Agent Workflows</span><span class="tag">WhatsApp Cloud API</span><span class="tag">Telegram Bots</span><span class="tag">Twilio</span><span class="tag">Telnyx</span><span class="tag">Google Drive API</span></div>
+      </div>
+      <div class="exp-card reveal d1"><div class="ic"><i class="fas fa-server"></i></div>
+        <h3>Backend &amp; APIs</h3>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Flask</span><span class="tag">REST APIs</span><span class="tag">Webhooks</span><span class="tag">HMAC Auth</span><span class="tag">Stripe</span><span class="tag">Shopify App Dev</span></div>
+      </div>
+      <div class="exp-card reveal d2"><div class="ic"><i class="fas fa-database"></i></div>
+        <h3>Data, DB &amp; Tooling</h3>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">Pandas / NumPy</span><span class="tag">EDA</span><span class="tag">Docker</span><span class="tag">Git &amp; GitHub</span><span class="tag">Linux</span><span class="tag">Streamlit</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- Contact Section -->
-    <section id="contact" style="background-color: #0d0d14;">
-        <div class="container">
-            <h2 class="section-title text-center w-100">Get In Touch</h2>
-            <div class="row justify-content-center">
-                <div class="col-lg-6">
-                    <div class="card-custom p-4">
-                        <p class="text-center text-muted mb-4">
-                            Have a project in mind? Fill out the form below to message me directly on WhatsApp!
-                        </p>
-                        <form id="whatsappForm">
-                            <div class="mb-3">
-                                <label class="form-label">Name</label>
-                                <input type="text" id="name" class="form-control" placeholder="Your Name" required>
-                            </div>
-                            <div class="mb-3">
-                                <label class="form-label">Message</label>
-                                <textarea id="message" class="form-control" rows="4" placeholder="Briefly describe your project or inquiry..." required></textarea>
-                            </div>
-                            <button type="submit" class="btn btn-glow w-100">
-                                <i class="fab fa-whatsapp me-2"></i> Send to WhatsApp
-                            </button>
-                        </form>
-                    </div>
-                </div>
-                
-                <div class="col-lg-4 mt-5 mt-lg-0 text-center text-lg-start d-flex flex-column justify-content-center ps-lg-5">
-                    <div class="mb-4">
-                        <h5 class="text-white">Email Me</h5>
-                        <p class="text-muted">mazisial9296@gmail.com</p>
-                    </div>
-                    <div class="mb-4">
-                        <h5 class="text-white">Call / WhatsApp</h5>
-                        <p class="text-muted">+92 304 4335771</p>
-                    </div>
-                    <div>
-                        <h5 class="text-white">Socials</h5>
-                        <div class="social-icons">
-                            <a href="https://github.com/Mazharsial" target="_blank"><i class="fab fa-github"></i></a>
-                            <a href="https://www.linkedin.com/in/mazhar-sial-216a3b347" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<!-- ===================== PROJECTS ===================== -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Featured Work</div>
+      <h2 class="section-title">Projects that ship and solve real problems.</h2>
+      <p class="section-sub">Two production SaaS products, plus a curated set of AI, computer-vision and automation builds.</p>
+    </div>
+
+    <!-- Featured -->
+    <div class="featured">
+      <article class="feat-card reveal">
+        <div class="feat-media"><span class="badge-live"><span class="pulse"></span> Live</span><img src="assets/covers/cartio.svg" alt="Cartio multi-channel recovery flow: voice to WhatsApp to SMS" loading="lazy"></div>
+        <div class="feat-body">
+          <div class="feat-cat">AI Automation · Production SaaS</div>
+          <h3>Cartio — AI Shopify Cart-Recovery SaaS</h3>
+          <p>Recovers abandoned Shopify carts with autonomous AI voice calls plus two-way WhatsApp &amp; SMS conversations and automated discount codes. I built the multi-channel flow engine (voice → WhatsApp → SMS) with per-store configuration and LLM-driven handling of inbound replies.</p>
+          <div class="card-tags">
+            <span class="tag">Python</span><span class="tag">.NET</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">VAPI</span><span class="tag">WhatsApp Cloud API</span><span class="tag">Docker</span>
+          </div>
+          <div class="feat-foot">
+            <a href="https://cartio.ai" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square"></i> Visit Live</a>
+          </div>
         </div>
-    </section>
+      </article>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p class="mb-0">&copy; <span id="year"></span> Mazhar Ali. All Rights Reserved.</p>
+      <article class="feat-card reveal d1">
+        <div class="feat-media"><span class="badge-live"><span class="pulse"></span> Live</span><img src="assets/covers/safetyops.svg" alt="Supplement SafetyOps compliance shield, document and 15-day deadline clock" loading="lazy"></div>
+        <div class="feat-body">
+          <div class="feat-cat">Backend &amp; Integrations · Regulated SaaS</div>
+          <h3>Supplement SafetyOps — FDA Compliance App</h3>
+          <p>Embedded Shopify app that records consumer adverse-event complaints and tracks the 15-business-day FDA reporting deadline on the merchant's own business-day calendar. AI extraction quotes its sources and abstains rather than guessing; ten-role RBAC, e-signatures, and a tamper-evident audit trail.</p>
+          <div class="card-tags">
+            <span class="tag">TypeScript</span><span class="tag">React Router 7</span><span class="tag">Node.js</span><span class="tag">PostgreSQL (RLS)</span><span class="tag">Shopify</span><span class="tag">Gemini</span><span class="tag">Docker</span>
+          </div>
+          <div class="feat-foot">
+            <a href="https://safetyops.etechflow.com" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fas fa-arrow-up-right-from-square"></i> Visit Live</a>
+            <a href="https://github.com/etechflow/supplement-safetyops" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fab fa-github"></i> Source</a>
+          </div>
         </div>
-    </footer>
+      </article>
+    </div>
 
-    <!-- Bootstrap JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    
-    
+    <!-- Filters -->
+    <div class="filters" id="filters">
+      <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="cv">Computer Vision</button>
+      <button class="filter" data-f="nlp">NLP &amp; GenAI</button>
+      <button class="filter" data-f="automation">AI Automation</button>
+      <button class="filter" data-f="data">Data Science</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="proj-grid" id="projGrid">
+
+      <article class="card" data-cat="cv">
+        <div class="card-media"><img src="images/blood-group.jpg" alt="Blood group type detection interface" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">Computer Vision</div>
+          <h4>Blood Group Type Detection</h4>
+          <p>Fine-tuned YOLOv8m model that detects and classifies human blood group types from images (≈83% accuracy).</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">YOLOv8m</span><span class="tag">OpenCV</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Blood-Group-Type-Detection-using-YOLOV8m" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a class="link-i" href="https://www.linkedin.com/posts/mazhar-sial-216a3b347_digitalimageprocessing-dip-aiinhealthcare-activity-7405689602755260416-yG04" target="_blank" rel="noopener"><i class="fas fa-play"></i> Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cv">
+        <div class="card-media"><img src="images/vehicle-plate.png" alt="Vehicle number-plate detection with OCR" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">Computer Vision</div>
+          <h4>Vehicle Number-Plate Detection</h4>
+          <p>Real-time license-plate detection with YOLOv8 and OCR-based text extraction.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">YOLOv8</span><span class="tag">OpenCV</span><span class="tag">Tesseract</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Vehicle-number-plate-detection" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="cv">
+        <div class="card-media"><img src="images/brain-tumor.png" alt="Brain tumor MRI classification" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">Computer Vision</div>
+          <h4>Brain Tumor MRI Classification</h4>
+          <p>Deep-learning classification of brain-tumor MRI scans using an EfficientNet-based CNN.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">EfficientNet</span><span class="tag">CNN</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Machine-Learning-Models" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="data">
+        <div class="card-media"><img src="images/handwritten-digit.jpg" alt="Handwritten digit recognition dashboard" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">Deep Learning</div>
+          <h4>Handwritten Digit Recognition</h4>
+          <p>CNN in TensorFlow with a real-time Streamlit prediction dashboard.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">CNN</span><span class="tag">Streamlit</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Handwritten-Digit-Recognition-using-CNN-Streamlit" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a class="link-i" href="https://www.linkedin.com/posts/mazhar-sial-216a3b347_day8-deeplearning-machinelearning-activity-7391514586769772558-MpJa" target="_blank" rel="noopener"><i class="fas fa-play"></i> Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="nlp">
+        <div class="card-media"><img src="images/movie-recommender.jpg" alt="Movie recommender system" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">NLP &amp; ML</div>
+          <h4>Movie Recommender System</h4>
+          <p>Content-based recommendation engine using TF-IDF and cosine similarity.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Scikit-learn</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Movie-recommeder-system" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+            <a class="link-i" href="https://www.linkedin.com/posts/mazhar-sial-216a3b347_machinelearning-datascience-python-activity-7390429476595175424-QayN" target="_blank" rel="noopener"><i class="fas fa-play"></i> Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="automation">
+        <div class="card-media"><img src="assets/covers/real-estate.svg" alt="AI real-estate deal analyzer concept" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">AI Automation</div>
+          <h4>AI Real-Estate Platform</h4>
+          <p>AI-driven platform for real-estate deal evaluation and lead handling with conversational AI agents.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">LLM APIs</span><span class="tag">Google Gemini</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/ai-real-estate-platform" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="automation">
+        <div class="card-media"><img src="assets/covers/lead-gen.svg" alt="AI lead-generation funnel concept" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">AI Automation</div>
+          <h4>Lead Gen Pro</h4>
+          <p>Automated lead-generation and outreach system built in Python with workflow automation.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">Automation</span><span class="tag">APIs</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/lead-gen-Pro" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="automation">
+        <div class="card-media"><img src="assets/covers/care-clinics.svg" alt="Healthcare document audit automation concept" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">AI Automation</div>
+          <h4>Care Clinics AI</h4>
+          <p>AI automation for healthcare and clinic document workflows and patient interaction.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">LLM APIs</span><span class="tag">n8n</span><span class="tag">Google Drive API</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/care-clinics-ai" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="nlp">
+        <div class="card-media"><img src="assets/covers/spice-restaurant.svg" alt="WhatsApp ordering bot concept" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">NLP &amp; GenAI</div>
+          <h4>Spice Restaurant — WhatsApp Ordering Bot</h4>
+          <p>AI chatbot that automates restaurant order handling and customer queries over WhatsApp.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">WhatsApp API</span><span class="tag">NLP</span><span class="tag">n8n</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/spice-restaurant-ai-whatsapp-bot" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="nlp">
+        <div class="card-media"><img src="assets/covers/support-chatbot.svg" alt="AI customer-support chatbot concept" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">NLP &amp; GenAI</div>
+          <h4>AI Customer-Support Chatbot</h4>
+          <p>AI chatbot for automated customer support with dataset-grounded / LLM responses.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">LLM APIs</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/AI-chatbot-support-platform" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="data">
+        <div class="card-media"><img src="images/stock-price.jpg" alt="Machine learning projects collection" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">Data Science</div>
+          <h4>Machine Learning Projects</h4>
+          <p>Classification, regression &amp; clustering — incl. Credit-Card Fraud (SMOTE + Random Forest), Heart-Disease prediction and Stock-Price prediction.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">TensorFlow</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Machine-Learning-Basic-Projects" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="data">
+        <div class="card-media"><img src="assets/covers/data-analysis.svg" alt="Online retail data analysis charts" loading="lazy"></div>
+        <div class="card-body">
+          <div class="card-cat">Data Science</div>
+          <h4>Data Analysis — Online Retail</h4>
+          <p>Exploratory data analysis and business insights on online-retail transaction data.</p>
+          <div class="card-tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SQL</span></div>
+          <div class="card-foot">
+            <a class="link-i" href="https://github.com/Mazharsial/Data-analysis-Project-Online-Retail" target="_blank" rel="noopener"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Experience</div>
+      <h2 class="section-title">From intern to shipping production AI.</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-when">JUL 2026 — PRESENT</div>
+        <h3 class="tl-role">Junior AI Developer</h3>
+        <div class="tl-org">eTechFlow · Development Department · Lahore, Pakistan (Onsite)</div>
+        <ul>
+          <li>Built and deployed <strong>Cartio</strong>, an AI-powered Shopify abandoned-cart recovery SaaS: autonomous voice-AI agents place recovery calls (VAPI + Telnyx / Twilio), plus two-way recovery over WhatsApp Cloud API and SMS, with automatic discount-code generation.</li>
+          <li>Engineered Cartio's multi-channel recovery flow engine (voice → WhatsApp → SMS) with per-store configuration and LLM-driven handling of inbound replies; integrated Meta WhatsApp Cloud API (OAuth, templates, HMAC-verified webhooks), deployed with Docker on Linux.</li>
+          <li>Built and deployed <strong>Supplement SafetyOps</strong>, an embedded Shopify app tracking the 15-business-day FDA adverse-event reporting deadline with AI-assisted extraction, RBAC + e-signatures, and a tamper-evident PostgreSQL audit trail.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-when">APR 2026 — JUL 2026</div>
+        <h3 class="tl-role">AI Intern</h3>
+        <div class="tl-org">eTechFlow · Development Department · Lahore, Pakistan (Onsite)</div>
+        <ul>
+          <li>Built a multi-platform e-commerce product sync portal (Flask + PostgreSQL) syncing products and orders across Shopify, WooCommerce, eBay, Magento and OpenCart, with bulk sync and automated rules.</li>
+          <li>Developed and shipped <strong>20+ commercial Magento 2 modules</strong> (PHP) with a Flask licensing portal, Stripe subscription checkout and automatic license-key activation; published to Packagist.</li>
+          <li>Built n8n automation workflows and AI agents / chatbots, including a healthcare document-audit system and a real-estate deal-analyzer powered by Google Gemini.</li>
+          <li>Certificate of Completion &amp; Experience Letter issued (Ref ETF/HR/INT/2026/018).</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-when">JUN 2024 — APR 2026</div>
+        <h3 class="tl-role">Freelance AI / Machine Learning Developer</h3>
+        <div class="tl-org">Self-Directed · Remote</div>
+        <ul>
+          <li>Designed and built a portfolio of <strong>15+ AI, ML, computer-vision and automation projects</strong> (published on GitHub), delivering end-to-end ML pipelines from preprocessing to training, evaluation and deployment.</li>
+          <li>Built FastAPI-based AI services, NLP chatbots and computer-vision models (YOLOv8, CNNs, OpenCV), plus n8n workflows integrating WhatsApp / Telegram bots.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION & CERTS ===================== -->
+<section id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Education &amp; Credentials</div>
+      <h2 class="section-title">Foundations &amp; certifications.</h2>
+    </div>
+    <div class="two-col">
+      <div class="panel reveal">
+        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+        <div class="edu-item"><div class="t">BS Computer Science (BSCS)</div><div class="s">Superior University, Lahore · CGPA 3.43</div><div class="d">2023 – 2027</div></div>
+        <div class="edu-item"><div class="t">F.Sc. Pre-Medical</div><div class="s">Kips College, Bahria Campus · 1002 marks / A+</div><div class="d">2020 – 2022</div></div>
+        <div class="edu-item"><div class="t">Matriculation (Science)</div><div class="s">GHSS Manga Mandi · 990 marks / A+</div><div class="d">2018 – 2020</div></div>
+      </div>
+      <div class="panel reveal d1">
+        <h3><i class="fas fa-certificate"></i> Certifications</h3>
+        <div class="cert-item"><i class="fas fa-award"></i><div><div class="t">AI Internship — eTechFlow</div><div class="s">Certificate of Completion &amp; Experience Letter · Ref ETF/HR/INT/2026/018 (Apr–Jul 2026)</div></div></div>
+        <div class="cert-item"><i class="fas fa-award"></i><div><div class="t">Python for Data Science, AI &amp; Development</div><div class="s">IBM / Coursera · Jul 2025</div></div></div>
+        <div class="cert-item"><i class="fas fa-award"></i><div><div class="t">Data Analysis with Python</div><div class="s">IBM / Coursera · Aug 2025</div></div></div>
+        <div class="cert-item"><i class="fas fa-award"></i><div><div class="t">Introduction to SQL</div><div class="s">SoloLearn &amp; Superior University · May 2025</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GITHUB ===================== -->
+<section id="github" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Open Source</div>
+      <h2 class="section-title">Live from GitHub.</h2>
+      <p class="section-sub">Public repositories, loaded directly from the GitHub API. Explore the full profile for more.</p>
+    </div>
+    <div class="gh-head reveal">
+      <a href="https://github.com/Mazharsial" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fab fa-github"></i> @Mazharsial on GitHub</a>
+    </div>
+    <div class="repo-grid" id="repoGrid" aria-live="polite"></div>
+    <p class="repo-note" id="repoNote"></p>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Contact</div>
+      <h2 class="section-title">Let's build something intelligent.</h2>
+      <p class="section-sub">Open to AI/ML engineering roles and freelance projects. The quickest way to reach me is WhatsApp or email.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a class="ci" href="mailto:mazisial9296@gmail.com"><span class="ic"><i class="fas fa-envelope"></i></span><span><small>Email</small><b>mazisial9296@gmail.com</b></span></a>
+        <a class="ci" href="https://wa.me/923044335771" target="_blank" rel="noopener"><span class="ic"><i class="fab fa-whatsapp"></i></span><span><small>Call / WhatsApp</small><b>+92 304 4335771</b></span></a>
+        <a class="ci" href="https://www.linkedin.com/in/mazhar-sial-216a3b347" target="_blank" rel="noopener"><span class="ic"><i class="fab fa-linkedin"></i></span><span><small>LinkedIn</small><b>mazhar-sial</b></span></a>
+        <a class="ci" href="https://github.com/Mazharsial" target="_blank" rel="noopener"><span class="ic"><i class="fab fa-github"></i></span><span><small>GitHub</small><b>@Mazharsial</b></span></a>
+      </div>
+      <div class="form-card reveal d1">
+        <form id="waForm">
+          <div class="field"><label for="cName">Name</label><input id="cName" type="text" placeholder="Your name" required></div>
+          <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" rows="4" placeholder="Briefly describe your project or inquiry…" required></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
+          <p class="form-alt">Prefer email? <a href="mailto:mazisial9296@gmail.com">mazisial9296@gmail.com</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container foot-inner">
+    <div>
+      <div class="brand" style="margin-bottom:6px"><span class="dot"></span>Mazhar Ali</div>
+      <small>AI / Machine Learning Engineer · Lahore, Pakistan</small>
+    </div>
+    <div class="foot-social">
+      <a href="https://github.com/Mazharsial" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/mazhar-sial-216a3b347" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="mailto:mazisial9296@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+    </div>
+    <small>&copy; <span id="year"></span> Mazhar Ali. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
